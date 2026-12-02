@@ -1,297 +1,72 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="pt-BR">
 <head>
-    <meta charset="utf-8">
-    <title>Mirror Fashion</title>
-
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/estilos.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechSite | Tecnologia e Criatividade</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <header class="header">
+    <a class="logo" href="#inicio"><span>&lt;/&gt;</span> Tech<span class="purple">Site</span></a>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="nav-cta" href="#contato">Vamos conversar?</a>
+  </header>
 
-    <header class="container">
-
-        <h1>
-            <img src="img/logo.png" alt="Logo da Mirror Fashion">
-        </h1>
-
-        <p class="sacola">
-            Nenhum item na sacola de compras
-        </p>
-
-        <nav class="menu-opcoes">
-            <ul>
-                <li><a href="#">Sua Conta</a></li>
-                <li><a href="#">Lista de Desejos</a></li>
-                <li><a href="#">Cartão Fidelidade</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-                <li><a href="#">Ajuda</a></li>
-            </ul>
-        </nav>
-
-    </header>
-
-    <section class="container destaque">
-
-        <section class="busca">
-
-            <h2>Busca</h2>
-
-            <form>
-                <input type="search">
-                <button>Buscar</button>
-            </form>
-
-        </section>
-
-        <section class="menu-departamentos">
-
-            <h2>Departamentos</h2>
-
-            <nav>
-                <ul>
-
-                    <li>
-                        <a href="#">Blusas e Camisas</a>
-                    </li>
-
-                    <li>
-                        <a href="#">Calças</a>
-                    </li>
-
-                    <li>
-                        <a href="#">Saias</a>
-                    </li>
-
-                    <li>
-                        <a href="#">Vestidos</a>
-                    </li>
-
-                    <li>
-                        <a href="#">Sapatos</a>
-                    </li>
-
-                    <li>
-                        <a href="#">Bolsas e Carteiras</a>
-                    </li>
-
-                    <li>
-                        <a href="#">Acessórios</a>
-                    </li>
-
-                </ul>
-            </nav>
-
-        </section>
-
-        <div class="destaque">
-
-            <img src="img/destaque-home.png"
-                 alt="Destaques da Mirror Fashion">
-
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">TECNOLOGIA • CRIATIVIDADE • INOVAÇÃO</p>
+        <h1>Transforme ideias<br>em realidade <span class="purple">digital.</span></h1>
+        <p class="intro">Um site moderno, rápido e feito com muito código.<br>
+          Explore, conheça e descubra o poder da tecnologia!</p>
+        <div class="buttons">
+          <a class="button primary" href="#projetos">🚀 Ver projetos</a>
+          <a class="button secondary" href="#sobre">Sobre mim</a>
         </div>
-
+      </div>
+      <div class="hero-art">
+        <img src="assets/techsite-preview.png" alt="Ilustração de um site tecnológico em tons roxos">
+      </div>
     </section>
 
+    <section class="features" id="sobre">
+      <h2>O que você encontra aqui?</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="icon">ϟ</div>
+          <h3>Performance</h3>
+          <p>Sites rápidos e otimizados para qualquer dispositivo.</p>
+        </article>
+        <article class="card">
+          <div class="icon">◆</div>
+          <h3>Segurança</h3>
+          <p>Boas práticas e atenção à segurança digital.</p>
+        </article>
+        <article class="card">
+          <div class="icon">★</div>
+          <h3>Design moderno</h3>
+          <p>Interfaces bonitas e intuitivas para uma experiência incrível.</p>
+        </article>
+      </div>
+    </section>
 
-    <!-- PAINÉIS DE PRODUTOS -->
+    <section class="projects" id="projetos">
+      <h2>Meu projeto</h2>
+      <p>Este é um projeto demonstrativo criado com HTML e CSS e publicado com GitHub Pages.</p>
+      <a class="button primary" href="#contato">Conheça mais</a>
+    </section>
+  </main>
 
-    <div class="container paineis">
-
-        <!-- PAINEL DE NOVIDADES -->
-
-        <section class="painel novidades">
-
-            <h2>Novidades</h2>
-
-            <ol>
-
-                <li>
-                    <a href="produto.html">
-                        <figure>
-                            <img src="img/produtos/miniatura1.png"
-                                 alt="Fuzz Cardigan">
-                            <figcaption>
-                                Fuzz Cardigan por R$ 129,90
-                            </figcaption>
-                        </figure>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="produto.html">
-                        <figure>
-                            <img src="img/produtos/miniatura2.png"
-                                 alt="Produto">
-                            <figcaption>
-                                Produto por R$ 129,90
-                            </figcaption>
-                        </figure>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="produto.html">
-                        <figure>
-                            <img src="img/produtos/miniatura3.png"
-                                 alt="Produto">
-                            <figcaption>
-                                Produto por R$ 129,90
-                            </figcaption>
-                        </figure>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="produto.html">
-                        <figure>
-                            <img src="img/produtos/miniatura4.png"
-                                 alt="Produto">
-                            <figcaption>
-                                Produto por R$ 129,90
-                            </figcaption>
-                        </figure>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="produto.html">
-                        <figure>
-                            <img src="img/produtos/miniatura5.png"
-                                 alt="Produto">
-                            <figcaption>
-                                Produto por R$ 129,90
-                            </figcaption>
-                        </figure>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="produto.html">
-                        <figure>
-                            <img src="img/produtos/miniatura6.png"
-                                 alt="Produto">
-                            <figcaption>
-                                Produto por R$ 129,90
-                            </figcaption>
-                        </figure>
-                    </a>
-                </li>
-
-            </ol>
-
-        </section>
-
-
-        <!-- PAINEL DE MAIS VENDIDOS -->
-
-        <section class="painel mais-vendidos">
-
-            <h2>Mais Vendidos</h2>
-
-            <ol>
-
-                <li>
-                    <a href="produto.html">
-                        <figure>
-                            <img src="img/produtos/miniatura1.png"
-                                 alt="Produto">
-                            <figcaption>
-                                Produto por R$ 129,90
-                            </figcaption>
-                        </figure>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="produto.html">
-                        <figure>
-                            <img src="img/produtos/miniatura2.png"
-                                 alt="Produto">
-                            <figcaption>
-                                Produto por R$ 129,90
-                            </figcaption>
-                        </figure>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="produto.html">
-                        <figure>
-                            <img src="img/produtos/miniatura3.png"
-                                 alt="Produto">
-                            <figcaption>
-                                Produto por R$ 129,90
-                            </figcaption>
-                        </figure>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="produto.html">
-                        <figure>
-                            <img src="img/produtos/miniatura4.png"
-                                 alt="Produto">
-                            <figcaption>
-                                Produto por R$ 129,90
-                            </figcaption>
-                        </figure>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="produto.html">
-                        <figure>
-                            <img src="img/produtos/miniatura5.png"
-                                 alt="Produto">
-                            <figcaption>
-                                Produto por R$ 129,90
-                            </figcaption>
-                        </figure>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="produto.html">
-                        <figure>
-                            <img src="img/produtos/miniatura6.png"
-                                 alt="Produto">
-                            <figcaption>
-                                Produto por R$ 129,90
-                            </figcaption>
-                        </figure>
-                    </a>
-                </li>
-
-            </ol>
-
-        </section>
-
-    </div>
-
-
-    <!-- RODAPÉ -->
-    <footer>
-        <div class="container">
-            <img src="img/logo-rodape.png" alt="Logo da Mirror Fashion">
-
-            <ul class="social">
-                <li>
-                    <a href="http://facebook.com/mirrorfashion">Facebook</a>
-                </li>
-                <li>
-                    <a href="https://x.com/mirrorfashion">X</a>
-                </li>
-                <li>
-                    <a href="http://instagram.com/mirrorfashion">Instagram</a>
-                </li>
-            </ul>
-        </div>
-    </footer>
-
+  <footer id="contato">
+    <a class="logo" href="#inicio"><span>&lt;/&gt;</span> Tech<span class="purple">Site</span></a>
+    <p>Feito por um estudante, com 💜 e muito código!</p>
+    <p class="copyright">Projeto educacional • 2026</p>
+  </footer>
 </body>
-
 </html>
-```
